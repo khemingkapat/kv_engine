@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [project]
-name = "kv-engine"
+name = "kv_engine"
 version = "0.1.0"
 description = "Engine-agnostic 3-axis KV-cache management core for consumer GPUs"
 readme = "README.md"

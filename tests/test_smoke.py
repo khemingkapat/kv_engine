@@ -1,4 +1,4 @@
-"""Minimal smoke tests for kv-engine package bootstrap."""
+"""Minimal smoke tests for kv_engine package bootstrap."""
 
 import kv_engine
 

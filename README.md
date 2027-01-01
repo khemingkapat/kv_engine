@@ -1,4 +1,4 @@
-# kv-engine
+# kv_engine
 
 Engine-agnostic 3-axis KV-cache management library (Structural compression, Spatial host tiering, Temporal prefetch/routing) for long-context LLM inference on consumer GPUs.
 

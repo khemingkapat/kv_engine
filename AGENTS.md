@@ -1,4 +1,4 @@
-# Guidelines for Agents: kv-engine
+# Guidelines for Agents: kv_engine
 
 > **Repository Role:** Execution Plane (Engine-Agnostic KV-Cache Runtime Core)
 > **Master Project Board:** [GitHub Project #9: KV-Cache Co-Optimization](https://github.com/users/khemingkapat/projects/9)
@@ -10,7 +10,7 @@
 ## 1. Repository Map
 
 ```text
-kv-engine/
+kv_engine/
 ├── src/kv_engine/        # Core library (pure PyTorch/NumPy; adapters added later)
 ├── tests/                # CPU-verifiable unit and invariant tests
 ├── docs/                 # Architecture notes and interface contracts (as added)
