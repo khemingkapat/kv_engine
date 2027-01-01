@@ -1,0 +1,25 @@
+# Python & packaging
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# Virtual environments & tool caches
+.venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.direnv/
+
+# Local-only agent rules, scripts & pointers
+.agents/rules/
+.agents/scripts/
+*.local
+
+# IDE / OS
+.DS_Store
+.vscode/
+.idea/
+*.swp
